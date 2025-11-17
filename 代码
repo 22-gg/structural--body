@@ -1,0 +1,14 @@
+//结构体的使用
+struct std
+{
+	char name[20];//限制可以放20个字符
+	int age;//
+	char tel[11];
+
+};
+int main()
+{
+	struct std s = { "xiaoming",18,"123456" };//用s这个变量来保存学生这个结构体
+	printf("%s,%d,%s", s.name, s.age, s.tel);//s是字符串，d是整数
+	return 0;
+}
